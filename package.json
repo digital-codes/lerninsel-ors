@@ -131,7 +131,7 @@
     "rimraf": "^2.6.0",
     "sass-loader": "^8.0.1",
     "selenium-server": "^3.0.1",
-    "semver": "^5.7.2",
+    "semver": "^5.7.3",
     "shelljs": "^0.7.6",
     "sinon": "^4.0.0",
     "sinon-chai": "^2.8.0",
